@@ -1,0 +1,31 @@
+﻿IMPORTANT - while TTBuddyAI is running:
+
+  * Alt+Tab does NOT work. Press ScrollLock to pause the program.
+  * F4 and Alt+F4 act as F11 (protection against accidental closing).
+
+ScrollLock - pause / resume
+Ctrl+Alt+Shift+Win+F12 - exit the program
+
+HOTKEYS - hold Tab and press:
+
+  1	Copy
+  2	Paste
+  3	Cut
+  4	Select all
+
+  Q	Delete to the left
+  W	Delete to the right
+  Z	Undo
+
+  E	Select one letter to the left
+  R	Select one letter to the right
+  C	Select one word to the left
+  V	Select one word to the right
+
+  S, D	New line without sending (Shift+Enter)
+  G, H	Enter
+
+A short press of Tab works as usual (it acts when you release the key).
+Shift+Tab works as usual.
+
+The hotkeys do not work inside windows running as administrator.

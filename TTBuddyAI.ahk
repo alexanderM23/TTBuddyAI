@@ -2,7 +2,7 @@
 #SingleInstance Force
 ; ================================================================================
 ; AutoHotkey TTBuddyAI Script v.1.0
-; by Aleksandrs M. Orrin (aka r.n. Aleksander Mamajevs)
+; by Alex Orren
 ; ================================================================================
 ;
 ; DESCRIPTION
@@ -94,7 +94,7 @@
 ; SYSTEM REQUIREMENTS:
 ; ================================================================================
 ; -  Windows 7/8/10/11
-; -  AutoHotkey v1.1+ or v2.0+
+; -  AutoHotkey v1.1+ (for AutoHotkey v2 use TTBuddyAI_v2.ahk)
 ; -  Script execution permissions
 ; -  That favorite AI answer engine UI you choose for your current work (or a forum chat window).
 ;

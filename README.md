@@ -1,6 +1,8 @@
 # TTBuddyAI (AutoHotkey)
 
-> Your keyboard sidekick. An AHK script that moves all critical editing controls to the top row (`Tab` + Numbers/Letters).
+### Your keyboard sidekick
+
+An AHK script that moves all critical editing controls to the top row (`Tab` + Numbers/Letters).
 
 ## 👀 A concept picture (not part of the script)
 
@@ -8,7 +10,7 @@
   <img src="docs/tab-lock.gif" alt="Concept animation: a Tab key held down, the top row turns into Copy, Paste, Cut, Select All" width="720">
 </p>
 
-<p align="center"><sub>A concept animation. It is not a recording of the script.</sub></p>
+<p align="center"><em>A concept animation. It is not a recording of the script.</em></p>
 
 The script itself is simple: you hold `Tab` with your own finger and tap a top-row key. `Tab` + `1` is Copy. You don't need a clamp, extra buttons or any hardware, just the `.ahk` file.
 
@@ -54,16 +56,49 @@ This isn’t about flexing your copy‑paste skills; it’s about fixing the fru
 | **Tab + C / V** | Select Word | Left / Right |
 
 ### 🛡️ System Controls
-*   **Alt + F4** → `F11` (Safety feature: prevents accidental closing).
+*   **Alt + F4** and **F4** → `F11` (Safety feature: prevents accidental closing).
 *   **ScrollLock** → **Pause Script** (Use this when you need the normal `Tab` key or `Alt+Tab`).
 *   **Ctrl+Alt+Shift+Win+F12** → **Emergency Exit** (Kills the script instantly).
 
 ---
 
+## 📦 Install
+
+### Option 1: the ready program (nothing else needed)
+
+1.  Download `TTBuddyAI-Setup-1.0.exe` from the [Releases page](https://github.com/alexanderM23/TTBuddyAI/releases).
+2.  Run it and follow the steps. Administrator rights are not required.
+3.  Optionally tick **Start TTBuddyAI together with Windows**.
+
+AutoHotkey does **not** need to be installed: everything is included.
+Requires 64-bit Windows 7 SP1 or later (tested on Windows 10).
+
+**Portable version:** download `TTBuddyAI.exe` from the same page and just run it.
+
+To remove the program: Windows **Settings → Apps → TTBuddyAI → Uninstall**.
+
+### Option 2: the script, if you already use AutoHotkey
+
+| Your [AutoHotkey](https://www.autohotkey.com/) version | File to run |
+| :--- | :--- |
+| **v1.1** | [`TTBuddyAI.ahk`](TTBuddyAI.ahk) |
+| **v2.0** | [`TTBuddyAI_v2.ahk`](TTBuddyAI_v2.ahk) |
+
+Both files have the same hotkeys.
+
+### Good to know
+
+*   While TTBuddyAI is running, **Alt+Tab does not work**. Press **ScrollLock** to pause it.
+*   The hotkeys do not work inside windows that run as administrator.
+*   The `.exe` files are not code-signed, so Windows may say "Windows protected your PC", and some antivirus programs flag compiled AutoHotkey programs by mistake. The full source is right here: you can read it or run the script instead.
+*   The `.exe` includes the [AutoHotkey](https://github.com/AutoHotkey/AutoHotkey) v2.0.33 interpreter, distributed under the GNU GPL v2.
+
+---
+
 ## 🚀 How to Roll (Usage)
 
-1.  **Install:** Get [AutoHotkey](https://www.autohotkey.com/) (v1.1 or v2.0).
-2.  **Run:** Double-click `TTBuddyAI.ahk`.
+1.  **Install:** Use the ready program or the script (see above).
+2.  **Run:** Start **TTBuddyAI** from the Start menu, or double-click your `.ahk` file.
 3.  **Workflow:**
     *   Hold `Tab` with your left pinky/ring finger.
     *   Tap `1` to Copy.
@@ -77,8 +112,8 @@ This isn’t about flexing your copy‑paste skills; it’s about fixing the fru
 *   You are in "easy mode" (tired, drinking coffee, or just lazy).
 
 ## License
-Free to use and tweak — just say who made it!
+Released under the [MIT License](LICENSE).
 
 ---
-*Maintained by Aleksandrs M. Orrin.*
+*Maintained by Alex Orren.*
 
